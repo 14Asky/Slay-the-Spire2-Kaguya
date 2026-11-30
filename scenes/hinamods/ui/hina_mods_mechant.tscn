@@ -1,10 +1,17 @@
-[gd_scene load_steps=2 format=3 uid="uid://d0jsj2cd5pw8k"]
+[gd_scene load_steps=3 format=3 uid="uid://d0jsj2cd5pw8k"]
 
 [ext_resource type="Texture2D" uid="uid://bfxulf6nb1gvh" path="res://HinaMods/Images/Visual/merchant_Kaguyaper.png" id="1_np7br"]
+[ext_resource type="SpineSkeletonDataResource" path="res://scenes/hinamods/spine/kaguya_spine_data.tres" id="2_spine"]
 
 [node name="Node2D" type="Node2D"]
 
+[node name="SpineSprite" type="SpineSprite" parent="."]
+skeleton_data_res = ExtResource("2_spine")
+preview_skin = "Default"
+scale = Vector2(0.32, 0.32)
+
 [node name="TextureRect" type="TextureRect" parent="."]
+visible = false
 offset_left = -300.0
 offset_top = -456.0
 offset_right = 299.0

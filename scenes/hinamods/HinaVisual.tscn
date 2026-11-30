@@ -1,4 +1,4 @@
-[gd_scene load_steps=66 format=3 uid="uid://1sb3yjut1s62"]
+[gd_scene load_steps=67 format=3 uid="uid://1sb3yjut1s62"]
 
 [ext_resource type="Texture2D" uid="uid://bnl21wuoewea1" path="res://images/hinamods/Visual/Attack_副本11111.png" id="1_j7c5a"]
 [ext_resource type="Texture2D" uid="uid://domhthx0vtpg5" path="res://images/hinamods/Visual/Dead.png" id="1_r0eoq"]
@@ -64,6 +64,8 @@
 [ext_resource type="Texture2D" uid="uid://u78wqtbh415x" path="res://scenes/creature_visuals/yachiyo/yachiyo_0039.png" id="62_c2i0o"]
 [ext_resource type="Texture2D" uid="uid://be5lsss041std" path="res://scenes/creature_visuals/yachiyo/yachiyo_0040.png" id="63_qv0f1"]
 [ext_resource type="Texture2D" uid="uid://cy5s0iwndc66e" path="res://scenes/creature_visuals/yachiyo/yachiyo_0041.png" id="64_yyu5g"]
+
+[ext_resource type="Script" path="res://src/Core/Nodes/Combat/NCreatureVisuals.cs" id="1_ncv"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yhpm5"]
 animations = [{
@@ -301,6 +303,7 @@ animations = [{
 }]
 
 [node name="HinaMods" type="Node2D"]
+script = ExtResource("1_ncv")
 
 [node name="Visuals" type="AnimatedSprite2D" parent="."]
 unique_name_in_owner = true

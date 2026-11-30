@@ -35,16 +35,29 @@ public sealed class LegacySingerMoonAoEPower : CustomPowerModel
         // 核心：检测月夜力量发生变化（获得/消耗 都触发）
         if (power is LegacyFortunePower && power.Owner == this.Owner && amount != 0)
         {
-            await DealDamageToAllEnemies(choiceContext);
+            await DealDamageToAllEnemies();
         }
     }
 
     /// <summary>
     /// ✅ 官方标准：对全体敌人造成伤害（照搬BlackHole）
     /// </summary>
-    private async Task DealDamageToAllEnemies(PlayerChoiceContext choiceContext)
+    /// <summary>
+    /// 对全体敌人造成伤害。写法对齐官方 <c>BlackHolePower.DealDamageToAllEnemies</c>：
+    /// **一次性把 HittableEnemies 集合传给 CreatureCmd.Damage**，而不是 foreach 逐个打。
+    /// 逐个打会在循环里每次 new 一个 BlockingPlayerChoiceContext，联机下抽牌/伤害的
+    /// 确定性序列被打断，容易造成两端状态分歧。
+    /// </summary>
+    private async Task DealDamageToAllEnemies()
     {
         Flash(); // 力量闪光特效
-        foreach (var enemy in CombatState.HittableEnemies) { await CreatureCmd.Damage(new BlockingPlayerChoiceContext(), enemy, 3, ValueProp.Unpowered, Owner, null, null); }
+        await CreatureCmd.Damage(
+            new BlockingPlayerChoiceContext(),
+            CombatState.HittableEnemies,
+            Amount,
+            ValueProp.Unpowered,
+            Owner,
+            null,
+            null);
     }
 }
