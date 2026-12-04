@@ -80,6 +80,17 @@ namespace KaguyaMod
                 Kaguya.HinaMods.UI.HinaCombatHud.Register();
                 var harmony = new Harmony("Kaguya.Mod");
                 harmony.PatchAll();
+
+                // 月见八千代合并：其 Harmony 补丁已被上面的 PatchAll 覆盖，这里只补 HUD 注册。
+                // 单独 try/catch：八千代侧初始化失败不能拖垮 Kaguya 自己的配置注册。
+                try
+                {
+                    Yachiyo.MainFile.Initialize();
+                }
+                catch (System.Exception ye)
+                {
+                    Log.Error("KaguyaMod - 月见八千代 HUD 初始化失败: " + ye.Message);
+                }
             }
             catch (System.Exception e)
             {

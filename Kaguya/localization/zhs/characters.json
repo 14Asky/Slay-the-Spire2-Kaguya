@@ -27,5 +27,21 @@
   "KAGUYA-HINA_CHARACTER.eventDeathPrevention": "彩叶...",
   "KAGUYA-HINA_CHARACTER.banter.alive.endTurnPing": "辉夜叫你快一点...",
   "KAGUYA-HINA_CHARACTER.banter.dead.endTurnPing": "彩叶...我要回家...",
-  "KAGUYA-HINA_CHARACTER.goldMonologue": "[sine]金币耶...[/sine]..."
+  "KAGUYA-HINA_CHARACTER.goldMonologue": "[sine]金币耶...[/sine]...",
+  "YACHIYO-YACHIYO_CHARACTER.title": "月见八千代",
+  "YACHIYO-YACHIYO_CHARACTER.titleObject": "月见八千代",
+  "YACHIYO-YACHIYO_CHARACTER.description": "「月读」的管理员，也是这里最受欢迎的主播。\n八千年过去了，她的歌声从未停过——现在也一样。",
+  "YACHIYO-YACHIYO_CHARACTER.pronounObject": "她",
+  "YACHIYO-YACHIYO_CHARACTER.possessiveAdjective": "她的",
+  "YACHIYO-YACHIYO_CHARACTER.pronounPossessive": "她的",
+  "YACHIYO-YACHIYO_CHARACTER.pronounSubject": "她",
+  "YACHIYO-YACHIYO_CHARACTER.cardsModifierTitle": "月见八千代卡牌",
+  "YACHIYO-YACHIYO_CHARACTER.cardsModifierDescription": "月见八千代的卡牌会出现在奖励与商店中。",
+  "YACHIYO-YACHIYO_CHARACTER.unlockText": "解锁这个角色。",
+  "YACHIYO-YACHIYO_CHARACTER.aromaPrinciple": "[gold]月见八千代[/gold]",
+  "YACHIYO-YACHIYO_CHARACTER.eventDeathPrevention": "演出……还没结束。",
+  "YACHIYO-YACHIYO_CHARACTER.goldMonologue": "[sine]这些金币，能换一场更好的演出……[/sine]",
+  "YACHIYO-YACHIYO_CHARACTER.banter.alive.endTurnPing": "八千代在等你，快一点。",
+  "YACHIYO-YACHIYO_CHARACTER.banter.dead.endTurnPing": "……演出到此为止。",
+  "YACHIYO-YACHIYO_CHARACTER.shortTitle": "八千代"
 }

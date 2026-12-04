@@ -14,7 +14,6 @@
   "KAGUYA-SAKAYORI_IROHA.title": "Sakayori Iroha",
   "KAGUYA-SAKAYORI_IROHA.titleObject": "Sakayori Iroha",
   "KAGUYA-SAKAYORI_IROHA.unlockText": "Unlock this character.",
-
   "KAGUYA-HINA_CHARACTER.title": "Kaguya",
   "KAGUYA-HINA_CHARACTER.titleObject": "Kaguya",
   "KAGUYA-HINA_CHARACTER.description": "A curious maiden who came from the moon, appearing from a seven-colored gaming console pole. Cheerful and fond of acting spoiled, sometimes a little willful. After meeting Iroha, she came to understand human emotions, love, and resistance. She once returned to the moon, but Iroha's singing made her resolve to come back to Earth.",
@@ -28,5 +27,21 @@
   "KAGUYA-HINA_CHARACTER.eventDeathPrevention": "Iroha...",
   "KAGUYA-HINA_CHARACTER.banter.alive.endTurnPing": "Kaguya says hurry up...",
   "KAGUYA-HINA_CHARACTER.banter.dead.endTurnPing": "Iroha... I want to go home...",
-  "KAGUYA-HINA_CHARACTER.goldMonologue": "[sine]Gold coins...[/sine]..."
+  "KAGUYA-HINA_CHARACTER.goldMonologue": "[sine]Gold coins...[/sine]...",
+  "YACHIYO-YACHIYO_CHARACTER.title": "Yachiyo Runami",
+  "YACHIYO-YACHIYO_CHARACTER.titleObject": "Yachiyo Runami",
+  "YACHIYO-YACHIYO_CHARACTER.description": "Administrator of Tsukuyomi—and its most-watched streamer.\nEight thousand years on, her song has never once stopped. It won't now, either.",
+  "YACHIYO-YACHIYO_CHARACTER.pronounObject": "her",
+  "YACHIYO-YACHIYO_CHARACTER.possessiveAdjective": "her",
+  "YACHIYO-YACHIYO_CHARACTER.pronounPossessive": "hers",
+  "YACHIYO-YACHIYO_CHARACTER.pronounSubject": "she",
+  "YACHIYO-YACHIYO_CHARACTER.cardsModifierTitle": "Yachiyo Runami Cards",
+  "YACHIYO-YACHIYO_CHARACTER.cardsModifierDescription": "Yachiyo Runami's cards will appear in rewards and shops.",
+  "YACHIYO-YACHIYO_CHARACTER.unlockText": "Unlock this character.",
+  "YACHIYO-YACHIYO_CHARACTER.aromaPrinciple": "[gold]Yachiyo Runami[/gold]",
+  "YACHIYO-YACHIYO_CHARACTER.eventDeathPrevention": "The show... isn't over yet.",
+  "YACHIYO-YACHIYO_CHARACTER.goldMonologue": "[sine]With this gold, I could stage something better...[/sine]",
+  "YACHIYO-YACHIYO_CHARACTER.banter.alive.endTurnPing": "Yachiyo is waiting. Hurry up.",
+  "YACHIYO-YACHIYO_CHARACTER.banter.dead.endTurnPing": "...That's the end of the show.",
+  "YACHIYO-YACHIYO_CHARACTER.shortTitle": "Yachiyo"
 }

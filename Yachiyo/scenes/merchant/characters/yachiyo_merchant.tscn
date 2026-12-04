@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://YachiyoCode/Others/YachiyoMerchantCharacter.cs" id="1_script"]
+[ext_resource type="Texture2D" path="res://Yachiyo/images/merchant/yachiyo_merchant.png" id="2_tex"]
+
+[node name="YachiyoMerchant" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = -300.0
+offset_top = -534.0
+offset_right = 300.0
+offset_bottom = 0.0
+texture = ExtResource("2_tex")

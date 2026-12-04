@@ -49,6 +49,11 @@ public static class KaguyaContentFilter
         if (!__result) return;
         if (__instance.GetType().Assembly != KaguyaAssembly) return;
 
+        // 月见八千代（合并内容，命名空间 Yachiyo.*）不参与 Kaguya 角色过滤：
+        // 否则在只带八千代的队伍里，她的遗物/事件会被 ShouldAllow 误判为不可用。
+        if (__instance.GetType().Namespace?.StartsWith("Yachiyo", StringComparison.Ordinal) == true)
+            return;
+
         // 版本过滤：不属于当前版本的那一套直接判为不可用。
         // 只作用于辉夜侧（Kaguya.HinaMods.*）；彩叶侧命名空间是 Kaguya.Cards / Kaguya.Relics 等，不受影响。
         if (IsHinaContent(__instance) && IsLegacyContent(__instance) != KaguyaModConfig.UseLegacyHina)

@@ -1,0 +1,154 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Texture2D" path="res://Yachiyo/images/ui/combat/energy_counters/yachiyo/yachiyo_orb_layer_1.png" id="1_l1"]
+[ext_resource type="Texture2D" path="res://Yachiyo/images/ui/combat/energy_counters/yachiyo/yachiyo_orb_layer_2.png" id="2_l2"]
+[ext_resource type="Texture2D" path="res://Yachiyo/images/ui/combat/energy_counters/yachiyo/yachiyo_orb_layer_3.png" id="3_l3"]
+[ext_resource type="Texture2D" path="res://Yachiyo/images/ui/combat/energy_counters/yachiyo/yachiyo_orb_layer_4.png" id="4_l4"]
+[ext_resource type="Texture2D" path="res://Yachiyo/images/ui/combat/energy_counters/yachiyo/yachiyo_orb_layer_5.png" id="5_l5"]
+[ext_resource type="Texture2D" path="res://Yachiyo/images/ui/combat/energy_counters/yachiyo/energy_orb_shine.png" id="6_shine"]
+[ext_resource type="Texture2D" path="res://Yachiyo/images/ui/combat/energy_counters/yachiyo/energy_orb_burst.png" id="7_burst"]
+[ext_resource type="FontVariation" path="res://themes/kreon_bold_shared.tres" id="8_font"]
+
+[sub_resource type="ParticleProcessMaterial" id="ppm_shine"]
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 6.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 0.0
+initial_velocity_max = 4.0
+scale_min = 0.85
+scale_max = 1.0
+color = Color(0.55, 0.86, 0.96, 0.55)
+
+[sub_resource type="ParticleProcessMaterial" id="ppm_burst"]
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 10.0
+gravity = Vector3(0, 0, 0)
+initial_velocity_min = 0.0
+initial_velocity_max = 8.0
+scale_min = 0.7
+scale_max = 1.0
+color = Color(1, 0.86, 0.45, 0.6)
+
+[node name="YachiyoEnergyCounter" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 128.0
+pivot_offset = Vector2(64, 64)
+
+[node name="BurstBack" type="GpuParticles2D" parent="."]
+position = Vector2(64, 64)
+emitting = true
+amount = 2
+one_shot = false
+lifetime = 2.4
+local_coords = true
+visibility_rect = Rect2(-128, -128, 256, 256)
+process_material = SubResource("ppm_shine")
+texture = ExtResource("6_shine")
+angle_min = 0.0
+angle_max = 360.0
+scale_amount_min = 0.55
+scale_amount_max = 0.62
+
+[node name="Layers" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Layer1" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_l1")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Layer2" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_l2")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Layer3" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_l3")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Layer4" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_l4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Layer5" type="TextureRect" parent="Layers"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("5_l5")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BurstFront" type="GpuParticles2D" parent="."]
+position = Vector2(64, 64)
+emitting = true
+amount = 1
+one_shot = false
+lifetime = 3.0
+local_coords = true
+visibility_rect = Rect2(-128, -128, 256, 256)
+process_material = SubResource("ppm_burst")
+texture = ExtResource("7_burst")
+angle_min = 0.0
+angle_max = 360.0
+scale_amount_min = 0.38
+scale_amount_max = 0.46
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0.976471, 0.878431, 1)
+theme_override_colors/font_outline_color = Color(0.0549019, 0.180392, 0.305882, 1)
+theme_override_constants/outline_size = 6
+theme_override_fonts/font = ExtResource("8_font")
+theme_override_font_sizes/font_size = 44
+text = "3"
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -27,5 +27,21 @@
   "KAGUYA-HINA_CHARACTER.eventDeathPrevention": "彩葉…",
   "KAGUYA-HINA_CHARACTER.banter.alive.endTurnPing": "かぐやが早くしろって言ってるよ…",
   "KAGUYA-HINA_CHARACTER.banter.dead.endTurnPing": "彩葉…家に帰りたい…",
-  "KAGUYA-HINA_CHARACTER.goldMonologue": "[sine]ゴールドだ…[/sine]..."
+  "KAGUYA-HINA_CHARACTER.goldMonologue": "[sine]ゴールドだ…[/sine]...",
+  "YACHIYO-YACHIYO_CHARACTER.title": "月見ヤチヨ",
+  "YACHIYO-YACHIYO_CHARACTER.titleObject": "月見ヤチヨ",
+  "YACHIYO-YACHIYO_CHARACTER.description": "「月読」の管理者にして、最も人気の配信者。\n八千年が過ぎても、彼女の歌は一度も止まっていない——今も、これからも。",
+  "YACHIYO-YACHIYO_CHARACTER.pronounObject": "彼女",
+  "YACHIYO-YACHIYO_CHARACTER.possessiveAdjective": "彼女の",
+  "YACHIYO-YACHIYO_CHARACTER.pronounPossessive": "彼女のもの",
+  "YACHIYO-YACHIYO_CHARACTER.pronounSubject": "彼女",
+  "YACHIYO-YACHIYO_CHARACTER.cardsModifierTitle": "月見ヤチヨのカード",
+  "YACHIYO-YACHIYO_CHARACTER.cardsModifierDescription": "月見ヤチヨのカードが報酬やショップに出現します。",
+  "YACHIYO-YACHIYO_CHARACTER.unlockText": "このキャラクターを解放する。",
+  "YACHIYO-YACHIYO_CHARACTER.aromaPrinciple": "[gold]月見ヤチヨ[/gold]",
+  "YACHIYO-YACHIYO_CHARACTER.eventDeathPrevention": "公演は……まだ終わらない。",
+  "YACHIYO-YACHIYO_CHARACTER.goldMonologue": "[sine]この金貨で、もっと良い公演を……[/sine]",
+  "YACHIYO-YACHIYO_CHARACTER.banter.alive.endTurnPing": "八千代が待っている、早くして。",
+  "YACHIYO-YACHIYO_CHARACTER.banter.dead.endTurnPing": "……公演はここまで。",
+  "YACHIYO-YACHIYO_CHARACTER.shortTitle": "ヤチヨ"
 }
