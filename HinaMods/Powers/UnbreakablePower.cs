@@ -1,4 +1,4 @@
-﻿using BaseLib.Abstracts;
+using BaseLib.Abstracts;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
@@ -38,7 +38,7 @@ namespace Kaguya.Powers
         protected override object InitInternalData() => new Data();
 
         // 限制每回合受到的伤害不超过 Amount
-        public override decimal ModifyHpLostBeforeOstyLate(Creature target, decimal amount, ValueProp props, Creature dealer, CardModel cardSource)
+        public override decimal ModifyHpLostBeforeOstyLate(Creature target, decimal amount, ValueProp props, Creature dealer, CardModel cardSource, DamagePreviewTiming timing)
         {
             if (target != Owner) return amount;
             if (amount == 0m) return amount;

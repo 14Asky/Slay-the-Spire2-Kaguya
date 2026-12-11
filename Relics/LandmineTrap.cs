@@ -41,7 +41,7 @@ namespace Kaguya.Relics
             return Task.CompletedTask;
         }
 
-        public override decimal ModifyHpLostBeforeOsty(Creature target, decimal amount, ValueProp props, Creature dealer, CardModel cardSource)
+        public override decimal ModifyHpLostBeforeOsty(Creature target, decimal amount, ValueProp props, Creature dealer, CardModel cardSource, DamagePreviewTiming timing)
         {
             // 只在战斗中进行中生效
             if (!CombatManager.Instance.IsInProgress) return amount;
@@ -49,6 +49,9 @@ namespace Kaguya.Relics
             if (target != Owner.Creature) return amount;
             if (_hasTriggeredThisCombat) return amount;
             if (amount <= 0) return amount;
+            // 0.115：伤害预览（敌人意图/中毒预览）只是预演，绝不能触发陷阱/反伤等副作用；
+            // 但陷阱尚未触发时本次伤害会被完全免疫，所以预览按免疫（0）显示，与实际结果一致。
+            if (timing != DamagePreviewTiming.None) return 0m;
 
             // 触发陷阱
             _hasTriggeredThisCombat = true;

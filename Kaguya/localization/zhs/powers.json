@@ -475,8 +475,8 @@
   "YACHIYO-YACHIYO_REST_POWER.description": "每累计获得4层[purple]旋律[/purple]，就获得等层数的[blue]协作[/blue]。",
   "YACHIYO-YACHIYO_REST_POWER.smartDescription": "每累计获得4层[purple]旋律[/purple]，获得等层数[blue]协作[/blue]。",
   "YACHIYO-YACHIYO_PARRY_POWER.title": "招架",
-  "YACHIYO-YACHIYO_PARRY_POWER.description": "本回合内，你接下来的{N}张[gold]攻击牌[/gold]打出时不消耗[blue]协作[/blue]。",
-  "YACHIYO-YACHIYO_PARRY_POWER.smartDescription": "本回合内，你接下来的{N}张[gold]攻击牌[/gold]打出时不消耗[blue]协作[/blue]。",
+  "YACHIYO-YACHIYO_PARRY_POWER.description": "本回合内，你接下来的{Amount}张[gold]攻击牌[/gold]打出时不消耗[blue]协作[/blue]。",
+  "YACHIYO-YACHIYO_PARRY_POWER.smartDescription": "本回合内，你接下来的{Amount}张[gold]攻击牌[/gold]打出时不消耗[blue]协作[/blue]。",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.title": "伞舞",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.description": "本回合你的[gold]攻击牌[/gold]不消耗[blue]协作[/blue]；回合结束时，[blue]协作[/blue]减半。",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.smartDescription": "本回合你的[gold]攻击牌[/gold]不消耗[blue]协作[/blue]；回合结束时，[blue]协作[/blue]减半。"

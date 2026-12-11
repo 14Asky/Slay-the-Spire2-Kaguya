@@ -475,8 +475,8 @@
   "YACHIYO-YACHIYO_ENCORE_GUARD_POWER.description": "Whenever you gain [purple]Melody[/purple] this turn, gain an additional [blue]{Amount}[/blue] Block.",
   "YACHIYO-YACHIYO_ENCORE_GUARD_POWER.smartDescription": "Gain [blue]{Amount}[/blue] Block whenever you gain [purple]Melody[/purple] this turn.",
   "YACHIYO-YACHIYO_PARRY_POWER.title": "Parry",
-  "YACHIYO-YACHIYO_PARRY_POWER.description": "This turn, your next {N} [gold]Attack[/gold] cards do not consume [blue]Collaboration[/blue].",
-  "YACHIYO-YACHIYO_PARRY_POWER.smartDescription": "This turn, your next {N} [gold]Attack[/gold] cards do not consume [blue]Collaboration[/blue].",
+  "YACHIYO-YACHIYO_PARRY_POWER.description": "This turn, your next {Amount} [gold]Attack[/gold] cards do not consume [blue]Collaboration[/blue].",
+  "YACHIYO-YACHIYO_PARRY_POWER.smartDescription": "This turn, your next {Amount} [gold]Attack[/gold] cards do not consume [blue]Collaboration[/blue].",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.title": "Umbrella Dance",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.description": "This turn, your [gold]Attacks[/gold] do not spend [blue]Collaboration[/blue]; at end of turn, halve your [blue]Collaboration[/blue].",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.smartDescription": "This turn, your [gold]Attacks[/gold] do not spend [blue]Collaboration[/blue]; at end of turn, halve your [blue]Collaboration[/blue]."

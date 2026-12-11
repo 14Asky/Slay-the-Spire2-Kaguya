@@ -474,8 +474,8 @@
   "YACHIYO-YACHIYO_ENCORE_GUARD_POWER.description": "このターン中、[purple]旋律[/purple]を1回得るたび、追加で[blue]{Amount}[/blue]ブロックを得る。",
   "YACHIYO-YACHIYO_ENCORE_GUARD_POWER.smartDescription": "このターン中、[purple]旋律[/purple]を1回得るたび[blue]{Amount}[/blue]ブロックを得る。",
   "YACHIYO-YACHIYO_PARRY_POWER.title": "受け流し",
-  "YACHIYO-YACHIYO_PARRY_POWER.description": "このターン中、次の[gold]攻撃[/gold]カード{N}枚は[blue]協力[/blue]を消費しない。",
-  "YACHIYO-YACHIYO_PARRY_POWER.smartDescription": "このターン中、次の[gold]攻撃[/gold]カード{N}枚は[blue]協力[/blue]を消費しない。",
+  "YACHIYO-YACHIYO_PARRY_POWER.description": "このターン中、次の[gold]攻撃[/gold]カード{Amount}枚は[blue]協力[/blue]を消費しない。",
+  "YACHIYO-YACHIYO_PARRY_POWER.smartDescription": "このターン中、次の[gold]攻撃[/gold]カード{Amount}枚は[blue]協力[/blue]を消費しない。",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.title": "傘舞",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.description": "このターン中、[gold]攻撃[/gold]カードは[blue]協作[/blue]を消費しない。ターン終了時、[blue]協作[/blue]を半分にする。",
   "YACHIYO-YACHIYO_FREE_ATTACK_POWER.smartDescription": "このターン中、[gold]攻撃[/gold]カードは[blue]協作[/blue]を消費しない。ターン終了時、[blue]協作[/blue]を半分にする。"
